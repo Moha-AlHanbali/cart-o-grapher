@@ -1,0 +1,45 @@
+@import "https://js.arcgis.com/4.33/@arcgis/core/assets/esri/themes/dark/main.css";
+
+/* Map container */
+.map-container {
+    height: 100vh;
+    width: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+}
+
+.esri-attribution {
+    display: none;
+}
+
+.esri-ui-top-left .esri-component.esri-locate,
+.esri-ui-top-left .esri-component.esri-home,
+.esri-ui-top-left .esri-component.esri-zoom {
+    background-color: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+.esri-ui-top-left .esri-widget .esri-widget--button {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    font-size: 24px;
+    --calcite-icon-color: #3e7761;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 5px;
+}
+
+.esri-ui-top-left .esri-zoom {
+    margin-top: 50px;
+}
+
+.esri-ui-top-left {
+    top: 80px;
+}

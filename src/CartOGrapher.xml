@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="gbssaudi.cartographer.CartOGrapher" pluginWidget="true" needsEntityContext="true"
+    offlineCapable="true"
+    supportedPlatform="Web"
+    xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>CartOGrapher</name>
+    <description>Display FeatureCollection (from Shapefile JSON) using ArcGIS JS SDK</description>
+    <icon />
+    <properties>
+        <propertyGroup caption="General">
+
+            <property key="baseMapURL" type="expression" defaultValue="'https://basemaps.arcgis.com/arcgis/rest/services/World_Basemap_v2/VectorTileServer'">
+                <caption>GIS Basemap URL</caption>
+                <description>URL of a Vectortile Basemap</description>
+                <returnType type="String" />
+            </property>
+
+            <property key="featureJson" type="attribute" required="true">
+                <caption>Feature JSON</caption>
+                <description>FeatureCollection as JSON string</description>
+                <attributeTypes>
+                    <attributeType name="String" />
+                </attributeTypes>
+            </property>
+
+            <property key="siteSnapshotData" type="attribute" required="true"
+                onChange="onSiteSnapshotData">
+                <caption>Excavation Site Snapshot</caption>
+                <description>Image attribute to contain the generated Excavation Site Snapshot that will be rendered in the Permit</description>
+                <attributeTypes>
+                    <attributeType name="String" />
+                </attributeTypes>
+            </property>
+
+            <property key="onSiteSnapshotData" type="action">
+                <caption>On change</caption>
+                <description />
+            </property>
+        </propertyGroup>
+    </properties>
+</widget>

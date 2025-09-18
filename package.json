@@ -1,0 +1,43 @@
+{
+  "name": "cartographer",
+  "widgetName": "CartOGrapher",
+  "version": "1.0.0",
+  "description": "Display FeatureCollection (from Shapefile JSON) using ArcGIS JS SDK",
+  "copyright": "GBSSaudi - All rights reserved.",
+  "author": "Mohammed Al-Hanbali",
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "Apache-2.0",
+  "config": {
+    "projectPath": "C:\\Users\\User\\Mendix\\e-services-cellular-towers-permit-frontend-Development",
+    "mendixHost": "http://localhost:8080",
+    "developmentPort": 3000
+  },
+  "packagePath": "gbssaudi",
+  "scripts": {
+    "start": "pluggable-widgets-tools start:server",
+    "dev": "pluggable-widgets-tools start:web",
+    "build": "pluggable-widgets-tools build:web",
+    "lint": "pluggable-widgets-tools lint",
+    "lint:fix": "pluggable-widgets-tools lint:fix",
+    "prerelease": "npm run lint",
+    "release": "pluggable-widgets-tools release:web"
+  },
+  "devDependencies": {
+    "@mendix/pluggable-widgets-tools": "^10.15.0",
+    "javascript-obfuscator": "^4.1.1"
+  },
+  "dependencies": {
+    "classnames": "^2.2.6",
+    "esri-loader": "^3.7.0"
+  },
+  "resolutions": {
+    "react": "^18.2.0",
+    "react-native": "0.72.7"
+  },
+  "overrides": {
+    "react": "^18.2.0",
+    "react-native": "0.72.7"
+  }
+}
